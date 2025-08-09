@@ -10,16 +10,17 @@ _"Analyzing India’s 2024 General Election results through interactive state-wi
 - <a href="#dataset">Dataset</a>  
 - <a href="#how-to-use">How to Use</a>  
 - <a href="#dependencies">Dependencies</a>  
+- <a href="pbix file Link">pbix file Link</a>
 - <a href="#author--contact">Author & Contact</a>  
 
 ---  
 
-<h2 id="overview">📌 Overview</h2>  
+<h2><a class="anchor" id="overview">📌</a> Overview</h2>  
 An interactive Power BI dashboard analyzing the **2024 Indian General Election results**, covering seat distribution, alliance performance, state demographics, and constituency-level insights.  
 
 ---  
 
-<h2 id="key-features">🎯 Key Features</h2>  
+<h2><a class="anchor" id="key-features">🎯 </a>Key Features</h2>  
 ### 1. **Overview Analysis**  
    - Seat distribution by alliances (**NDA** vs **INDIA Alliance** vs **Others**).  
    - Percentage of total seats won by each coalition.  
@@ -37,14 +38,14 @@ An interactive Power BI dashboard analyzing the **2024 Indian General Election r
 
 ---  
 
-<h2 id="dataset">📂 Dataset</h2>  
+<h2><a class="anchor" id="dataset">📂</a> Dataset</h2>  
 - `/data/election_results_2024.csv` (State-wise seat allocation).  
 - `/data/constituency_results.csv` (Candidate-level data).  
 - Format: CSV (cleaned and processed in Power Query).  
 
 ---  
 
-<h2 id="how-to-use">🚀 How to Use</h2>  
+<h2><a class="anchor" id="how-to-use"></a> How to Use</h2>  
 1. **Download**: Clone this repo and open the `.pbix` file in **Power BI Desktop**.  
 2. **Refresh Data**: Connect to your data source if needed.  
 3. **Interact**:  
@@ -53,12 +54,17 @@ An interactive Power BI dashboard analyzing the **2024 Indian General Election r
 
 ---  
 
-<h2 id="dependencies">🔧 Dependencies</h2>  
-- Power BI Desktop (Version: 2024 or later).  
-- **India Map Visual** (optional, if using custom geography).  
+<h2><a class="anchor"id="dependencies"></a> Dependencies</h2>  
+1.  Power BI Desktop (Version: 2024 or later).
+ 
 
+ ---  
+
+<h2><a class="anchor" id="pbix file Link"></a> pbix file Link</h2>  
+
+## 📂 Dataset & Files
+- **Power BI Dashboard**: [Download .pbix file here](https://drive.google.com/file/d/1PH9_TtgdlsBN3Dl61cdRI3oSTIcxbi-_/view?usp=drive_link)
 ---  
-
 
 
 <h2><a class="anchor" id="author--contact"></a>Author & Contact</h2>
